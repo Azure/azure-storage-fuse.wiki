@@ -18,11 +18,11 @@ blobfuse is currently available in the Microsoft product repositories for Ubuntu
 
 On Ubuntu:
 
-    sudo apt-get install blobfuse
+    sudo apt-get install blobfuse fuse
 
 On RedHat/CentOS
 
-    sudo yum install blobfuse
+    sudo yum install blobfuse fuse
 
 You're set to go! Now follow the [Configuring and Running](https://github.com/Azure/azure-storage-fuse/wiki/Configuring-and-Running) wiki to configure a temp location, as well as your credentials.
 
