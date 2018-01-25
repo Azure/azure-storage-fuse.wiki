@@ -26,6 +26,27 @@ FUSE allows mounting filesystem in user space, and is only accessible by the use
 
 Your system has an earlier version of FUSE module installed. blobfuse is tested and developed with FUSE 2.9.x. Please install FUSE 2.9.
 
+**6. When mounting using the fstab method (e.g. mount -a), you get an error from mount:**
+```
+mount: wrong fs type, bad option, bad superblock on /scripts/mount.sh,
+       missing codepage or helper program, or other error
+
+       In some cases useful info is found in syslog - try
+       dmesg | tail or so.
+```
+
+Make sure the fuse package is installed (in addition to blobfuse), e.g. on Centos, Fedora, RHEL:
+
+``` yum install fuse ```
+
+
+**2. fusermount: command not found**
+
+You try to unmount the blob storage, but the recommended command is not found. Whilst `umount` may work instead, fusermount is the recommended methos, so install the fuse package, e.g.:
+
+``` yum install fuse ```
+
+
 # Problems with build
 **1. CMake Error: your CXX compiler: "CMAKE_CXX_COMPILER-NOTFOUND" was not found.**
 
