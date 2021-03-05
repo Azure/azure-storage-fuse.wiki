@@ -1,1 +1,1 @@
-Welcome to the azure-storage-fuse wiki!
+Welcome to the Blob Fuse wiki!
