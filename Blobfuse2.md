@@ -1,1 +1,0 @@
-Blobfuse2: Next generation of Blobfuse
