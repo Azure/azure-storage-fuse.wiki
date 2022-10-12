@@ -28,4 +28,12 @@ sudo tdnf install fuse fuse3 blobfuse2
 Now you're all set to go! 
 
 # Install from Source 
+1. Clone the GitHub repository
+```
+git clone https://github.com/Azure/azure-storage-fuse/
+git checkout main
+```
+If you do not have git, install git via `sudo apt-get install git`
+
+2. 
 
