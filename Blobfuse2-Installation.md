@@ -5,7 +5,7 @@ blobfuse2 is currently available in the Microsoft product repositories for Ubunt
 
 2. Install blobfuse2
 ### Ubuntu 18.04/Debian 9/Debian 10
-`sudo apt-get install fuse blobfuse2`
+```sudo apt-get install fuse blobfuse2```
 ### Ubuntu 20.04/Ubuntu 22.04/Debian 11
 `sudo apt-get install fuse fuse3 blobfuse2` 
 ### CentOS / RedHat
@@ -15,4 +15,7 @@ blobfuse2 is currently available in the Microsoft product repositories for Ubunt
 ### Mariner
 `sudo tdnf install fuse fuse3 blobfuse2`
 
+Now you're all set to go! 
+
+# Install from Source 
 
