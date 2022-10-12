@@ -4,10 +4,9 @@ blobfuse2 is currently available in the Microsoft product repositories for Ubunt
 1. Configure the apt/yum repository for Microsoft products following [this](https://docs.microsoft.com/en-us/windows-server/administration/Linux-Package-Repository-for-Microsoft-Software) guideline.
 
 2. Install blobfuse2
-## Ubuntu / Debian
-```
-sudo apt-get install fuse fuse3 blobfuse2
-```
+### Ubuntu / Debian
+Ubuntu 18.04/Debian 9/Debian 10: `sudo apt-get install fuse blobfuse2`
+Ubuntu 20.04/Ubuntu 22.04/Debian 11: `sudo apt-get install fuse fuse3 blobfuse2` 
 ## CentOS / RedHat
 ```
 sudo yum install fuse fuse3 blobfuse2
