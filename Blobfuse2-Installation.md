@@ -8,11 +8,11 @@ blobfuse2 is currently available in the Microsoft product repositories for Ubunt
 `sudo apt-get install fuse blobfuse2`
 ### Ubuntu 20.04/Ubuntu 22.04/Debian 11
 `sudo apt-get install fuse fuse3 blobfuse2` 
-## CentOS / RedHat
+### CentOS / RedHat
 `sudo yum install fuse fuse3 blobfuse2`
-## SUSE
+### SUSE
 `sudo zypper install fuse fuse3 blobfuse2`
-## Mariner
+### Mariner
 `sudo tdnf install fuse fuse3 blobfuse2`
 
 
