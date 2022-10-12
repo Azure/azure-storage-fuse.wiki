@@ -1,4 +1,5 @@
   * [Home](./Home)
   * [Blobfuse2](./Blobfuse2)
+    * [Security Warnings](./Blobfuse2-Security-Warnings)
   * [Blobfuse](./Blobfuse-(v1))
     * [Installation](./Blobfuse-Installation)
