@@ -4,23 +4,23 @@ blobfuse2 is currently available in the Microsoft product repositories for Ubunt
 ## 1. Configure the apt/yum repository for Microsoft products following [this](https://docs.microsoft.com/en-us/windows-server/administration/Linux-Package-Repository-for-Microsoft-Software) guideline.
 
 ## 2. Install blobfuse2
-Ubuntu 18.04 / Debian 9 / Debian 10
+### Ubuntu 18.04 / Debian 9 / Debian 10
 ```
 sudo apt-get install fuse blobfuse2
 ```
-Ubuntu 20.04 / Ubuntu 22.04 / Debian 11
+### Ubuntu 20.04 / Ubuntu 22.04 / Debian 11
 ```
 sudo apt-get install fuse fuse3 blobfuse2
 ``` 
-CentOS / RedHat
+### CentOS / RedHat
 ```
 sudo yum install fuse fuse3 blobfuse2
 ```
-SUSE
+### SUSE
 ```
 sudo zypper install fuse fuse3 blobfuse2
 ```
-Mariner
+### Mariner
 ```
 sudo tdnf install fuse fuse3 blobfuse2
 ```
@@ -39,19 +39,19 @@ git checkout -b main origin/main
 If you do not have git, install git via `sudo apt-get install git`
 
 ## 3. Install Dependencies
-Ubuntu 18.04 / Debian 9 / Debian 10
+### Ubuntu 18.04 / Debian 9 / Debian 10
 ```
 sudo apt-get install fuse libfuse-dev
 ```
-Ubuntu 20.04 / Ubuntu 22.04 / Debian 11
+### Ubuntu 20.04 / Ubuntu 22.04 / Debian 11
 ```
 sudo apt-get install fuse libfuse-dev fuse3 libfuse3-dev 
 ``` 
-CentOS / RedHat
+### CentOS / RedHat
 ```
 sudo yum install fuse libfuse-dev fuse3 libfuse3-dev 
 ```
-SUSE
+### SUSE
 ```
 sudo zypper install fuse libfuse-dev fuse3 libfuse3-dev 
 ```
