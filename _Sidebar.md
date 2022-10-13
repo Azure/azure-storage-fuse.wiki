@@ -4,7 +4,7 @@
     * [Supported Platforms](./Blobfuse2-Supported-Platforms)
     * [Security Warnings](./Blobfuse2-Security-Warnings)
     * [Enhancements over v1](./Blobfuse2-Enhancements)
-    * [Migration from V1](./Blobfuse2-Migration)
+    * [Migration from v1](./Blobfuse2-Migration)
     * [Installation](./Blobfuse2-Installation)
     * [Config](./Blobfuse2-Config)
     * [Logging](./Blobfuse2-Logging)
