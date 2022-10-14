@@ -5,4 +5,6 @@
 | FIO Sequential Write | 44% |
 | Multiple small file upload in parallel | 6% |
 | Multiple large file download in parallel | 11% |
+| ResNet50 image classification job (1.3Million images) | 8% |
+| 1-Billion files listing | v1 does not support this |
 
