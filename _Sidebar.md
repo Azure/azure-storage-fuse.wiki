@@ -7,7 +7,7 @@
     * [Performance Improvements](./Blobfuse2-Performance-Improvements)
     * [Config](./Blobfuse2-Config)
     * [Logging](./Blobfuse2-Logging)
-    * [Common Issues](./Blobfuse2-Common-Issues)
+    * [Troubleshoot](./Blobfuse2-Troubleshoot)
     * [Streaming](./Blobfuse2-Stremaing)
     * [Health Monitor](./Blobfuse2-Health-Monitor)
     * [Security Warnings](./Blobfuse2-Security-Warnings)
