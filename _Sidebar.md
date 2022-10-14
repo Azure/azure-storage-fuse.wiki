@@ -1,6 +1,5 @@
   * [Home](./Home)
   * [Blobfuse2](./Blobfuse2)
-    * [About](./Blobfuse2-About)
     * [Supported Platforms](./Blobfuse2-Supported-Platforms)
     * [Security Warnings](./Blobfuse2-Security-Warnings)
     * [Enhancements over v1](./Blobfuse2-Enhancements)
