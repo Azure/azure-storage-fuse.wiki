@@ -1,0 +1,18 @@
+## Following file-system operations are not supported in blobfuse 
+- mknod
+- link (hard link api)
+- setxattr
+- getxattr
+- listxattr
+- removexattr
+- access
+- lock
+- bmap
+- ioctl
+- poll
+- write_buf
+- read_buf
+- flock
+- fallocate
+- copyfilerange
+- lseek
