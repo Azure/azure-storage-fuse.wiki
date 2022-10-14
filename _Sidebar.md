@@ -8,6 +8,7 @@
     * [Config](./Blobfuse2-Config)
     * [Logging](./Blobfuse2-Logging)
     * [Troubleshoot](./Blobfuse2-Troubleshoot)
+    * [Limitations](./Blobfuse2-Limitations)
     * [Streaming](./Blobfuse2-Stremaing)
     * [Health Monitor](./Blobfuse2-Health-Monitor)
     * [Security Warnings](./Blobfuse2-Security-Warnings)
