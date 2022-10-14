@@ -4,7 +4,7 @@
     * [Installation](./Blobfuse2-Installation)
     * [Enhancements over v1](https://github.com/Azure/azure-storage-fuse/tree/main#distinctive-features-compared-to-blobfuse-v1x)
     * [Migration from v1](https://github.com/Azure/azure-storage-fuse/blob/main/MIGRATION.md)
-    * [Performance Improvements](./Blobfuse2-Performane-Improvements)
+    * [Performance Improvements](./Blobfuse2-Performance-Improvements)
     * [Config](./Blobfuse2-Config)
     * [Logging](./Blobfuse2-Logging)
     * [Common Issues](./Blobfuse2-Common-Issues)
