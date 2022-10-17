@@ -9,6 +9,6 @@
 | 1-Billion files listing | v1 does not support this |
 
 **Notes**
-- For FIO test below command is used
+- For the FIO test the following command is used
 
 `fio --randrepeat=1 --ioengine=libaio --gtod_reduce=1 --name=test--bs=4k --iodepth=64 --rw=rw --rwmixread=75 --size=4G --filename=testfile4G`
