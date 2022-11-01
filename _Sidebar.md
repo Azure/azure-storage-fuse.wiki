@@ -9,7 +9,7 @@
     * [Logging](./Blobfuse2-Logging)
     * [Troubleshoot](https://github.com/Azure/azure-storage-fuse/blob/main/TSG.md)
     * [Limitations](./Blobfuse2-Limitations)
-    * [Streaming](./Blobfuse2-Stremaing)
+    * [Streaming](https://github.com/Azure/azure-storage-fuse/blob/main/STREAMING.md)
     * [Health Monitor](https://github.com/Azure/azure-storage-fuse/blob/main/tools/health-monitor/README.md)
     * [Security Warnings](./Blobfuse2-Security-Warnings)
   * [Blobfuse](./Blobfuse-(v1))
