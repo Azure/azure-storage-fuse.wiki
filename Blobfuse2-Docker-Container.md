@@ -38,3 +38,6 @@ Script to install: [Link](https://github.com/Azure/azure-storage-fuse/blob/main/
 - Use instance id to attach a shell to running instnace
 `docker exec -it <instance id> bash`
 
+## Unmount Blobfuse2 and stop container instance
+`docker exec -it <instance id> fusermount -u /mnt/blobfuse_mnt` OR
+`docker exec -it <instance id> unfuse`
