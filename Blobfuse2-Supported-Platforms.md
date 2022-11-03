@@ -1,13 +1,13 @@
 The following platforms are supported for Blobfuse2 as of 10/12/2022
 
 ## Ubuntu 
-- Ubuntu 18.04 
+- Ubuntu 18.04 (fuse2)
 - Ubuntu 20.04
 - Ubuntu 22.04
 
 ## Debian
-- Debian 9.0
-- Debian 10.0
+- Debian 9.0 (fuse2)
+- Debian 10.0 (fuse2)
 - Debian 11.0
 
 ## CentOS
@@ -28,5 +28,6 @@ The following platforms are supported for Blobfuse2 as of 10/12/2022
 - Oracle 8.1
 
 ## Mariner
+- Mariner 1.0 (fuse2)
 - Mariner 2.0 
 
