@@ -10,15 +10,15 @@ sudo apt-get install fuse blobfuse2
 ```
 #### Ubuntu 20.04 / Ubuntu 22.04 / Debian 11
 ```
-sudo apt-get install fuse fuse3 blobfuse2
+sudo apt-get install fuse3 blobfuse2
 ``` 
 #### CentOS / RedHat
 ```
-sudo yum install fuse fuse3 blobfuse2
+sudo yum install fuse3 fuse3-libs blobfuse2
 ```
 #### SUSE
 ```
-sudo zypper install fuse fuse3 blobfuse2
+sudo zypper install fuse3 blobfuse2
 ```
 #### Mariner
 ```
@@ -45,15 +45,15 @@ sudo apt-get install fuse libfuse-dev
 ```
 #### Ubuntu 20.04 / Ubuntu 22.04 / Debian 11
 ```
-sudo apt-get install fuse libfuse-dev fuse3 libfuse3-dev 
+sudo apt-get install fuse3 libfuse3-dev 
 ``` 
 #### CentOS / RedHat
 ```
-sudo yum install fuse libfuse-dev fuse3 libfuse3-dev 
+sudo yum install fuse3 fuse3-devel
 ```
 #### SUSE
 ```
-sudo zypper install fuse libfuse-dev fuse3 libfuse3-dev 
+sudo zypper install fuse3 libfuse3-dev 
 ```
 #### Mariner
 ```
