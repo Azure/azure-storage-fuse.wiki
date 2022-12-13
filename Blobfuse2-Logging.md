@@ -55,9 +55,9 @@ azstorage.sdk-trace: true
 By default blobfuse2 dumps its logs in `/var/log/syslog` file. To redirect logs to a separate file follow below instructions. Files required for these commands are part of the package or can be found in the source code under 'systemd' directory.
 
 ```
-- copy 10-blobfuse.conf to /etc/rsyslog.d/
+- copy setup/11-blobfuse2.conf to /etc/rsyslog.d/
 
-- copy blobfuse-logrotate to /etc/logrotate.d/
+- copy setup/blobfuse2-logrotate to /etc/logrotate.d/
 
 - restart rsyslog service
 
