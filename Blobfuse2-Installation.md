@@ -77,3 +77,26 @@ If you would also like to build the health monitor binary, run the following com
 ```
 ./build.sh
 ```
+
+# Persisting mount
+1. Make sure the fuse package is installed (e.g., yum install fuse3 / apt-get install fuse3)
+2. Update config.yaml file with your preferred configuration.
+3. Edit /etc/fstab with the blobfuse script. 
+
+Add the following line to use mount.sh:
+
+```
+/<path_to_blobfuse2_mount.sh_file>/mount.sh   </path/to/desired/mountpoint>     fuse    defaults,_netdev
+```
+OR 
+
+Add the following line to run without mount.sh
+
+```
+blobfuse2 /home/azureuser/mntblobfuse fuse defaults,_netdev,--config-file=/home/azureuser/config.yaml,allow_other 0 0
+```
+
+## Common issues
+1. If you have added allow_other in above command, ensure allow_other setting is enabled at libfuse level. This configuration is set in /etc/fuse.conf file.
+2. Mount using /etc/fstab works with root privileges by-default, if you wish to use mount point through another user, allow_other is a must have config.
+3. Ensure mount path and temp-cache path have full access to other users as well.
