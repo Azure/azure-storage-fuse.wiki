@@ -100,3 +100,4 @@ blobfuse2 /home/azureuser/mntblobfuse fuse defaults,_netdev,--config-file=/home/
 1. If you have added allow_other in above command, ensure allow_other setting is enabled at libfuse level. This configuration is set in /etc/fuse.conf file.
 2. Mount using /etc/fstab works with root privileges by-default, if you wish to use mount point through another user, allow_other is a must have config.
 3. Ensure mount path and temp-cache path have full access to other users as well.
+4. When you are on a fuse3 compliant system, fs-type mentioned in /etc/fstab shall be "fuse3". If "fuse" is used and libfuse is not installed it will throw error in understanding the file-system type.
