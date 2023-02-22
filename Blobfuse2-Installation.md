@@ -101,3 +101,4 @@ blobfuse2 /home/azureuser/mntblobfuse fuse defaults,_netdev,--config-file=/home/
 2. Mount using /etc/fstab works with root privileges by-default, if you wish to use mount point through another user, allow_other is a must have config.
 3. Ensure mount path and temp-cache path have full access to other users as well.
 4. When you are on a fuse3 compliant system, fs-type mentioned in /etc/fstab shall be "fuse3". If "fuse" is used and libfuse is not installed it will throw error in understanding the file-system type.
+5. If you wish to use "mount all" create a script file that executes the mount all command and mention the script file in /etc/fstab. Ensure the script file runs "blobfuse2 mount all" command with "sudo" access otherwise mount all will fail when it's executed from /etc/fstab.
