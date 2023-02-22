@@ -86,7 +86,7 @@ If you would also like to build the health monitor binary, run the following com
 Add the following line to use mount.sh:
 
 ```
-/<path_to_blobfuse2_mount.sh_file>/mount.sh   </path/to/desired/mountpoint>     fuse    defaults,_netdev
+/<path_to_blobfuse2_mount.sh_file>/mount.sh   </path/to/desired/mountpoint>     fuse    defaults,_netdev 0 0
 ```
 OR 
 
