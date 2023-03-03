@@ -15,7 +15,7 @@ Script to install: [Link](https://github.com/Azure/azure-storage-fuse/blob/main/
 [Script](https://github.com/Azure/azure-storage-fuse/blob/main/docker/buildcontainer.sh)
 
 ## Docker command to pull pre-built container image
-`docker pull blobfuse2containers.azurecr.io/azure-blobfuse2.2.0.0-preview.4`
+`docker pull blobfuse2containers.azurecr.io/azure-blobfuse2.2.0.2`
 
 ## List and validate container image
 `docker images ls`: this shall list image just built or downloaded as per above step
@@ -30,7 +30,7 @@ Script to install: [Link](https://github.com/Azure/azure-storage-fuse/blob/main/
 - Inside container image, storage container is mounted on '/mnt/blobfuse_mnt'
 
 ## Sample command to run container instance
-`docker run -it --rm --cap-add=SYS_ADMIN --device=/dev/fuse --security-opt apparmor:unconfined -e AZURE_STORAGE_ACCOUNT -e AZURE_STORAGE_ACCESS_KEY -e AZURE_STORAGE_ACCOUNT_CONTAINER blobfuse2containers.azurecr.io/azure-blobfuse2.2.0.0-preview.4`
+`docker run -it --rm --cap-add=SYS_ADMIN --device=/dev/fuse --security-opt apparmor:unconfined -e AZURE_STORAGE_ACCOUNT -e AZURE_STORAGE_ACCESS_KEY -e AZURE_STORAGE_ACCOUNT_CONTAINER blobfuse2containers.azurecr.io/azure-blobfuse2.2.0.2`
         
 ## Attach to running instance and use your mount
 - Run below command to list running instances and retrieve the instance id
