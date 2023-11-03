@@ -1,7 +1,8 @@
 # Install from Apt/Yum Package Repositories
 blobfuse2 is currently available in the Microsoft product repositories for Ubuntu, Debian, CentOS, RedHat, SUSE and Mariner distros. Packages are only available for x86 platforms. 
 
-### 1. Configure the apt/yum repository for Microsoft products following [this](https://docs.microsoft.com/en-us/windows-server/administration/Linux-Package-Repository-for-Microsoft-Software) guideline.
+### 1. Configure the apt/yum repository for Microsoft products:
+Follow [this](https://docs.microsoft.com/en-us/windows-server/administration/Linux-Package-Repository-for-Microsoft-Software) guideline.
 
 ### 2. Install blobfuse2
 #### Ubuntu 18.04 / Debian 9 / Debian 10
