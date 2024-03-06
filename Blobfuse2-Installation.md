@@ -87,14 +87,18 @@ If you would also like to build the health monitor binary, run the following com
 Add the following line to use mount.sh:
 
 ```
-/<path_to_blobfuse2_mount.sh_file>/mount.sh   </path/to/desired/mountpoint>     fuse    defaults,_netdev 0 0
+/<path_to_blobfuse2_mount.sh_file>/mount.sh   </path/to/desired/mountpoint>     fuse3    defaults,_netdev 0 0
 ```
 OR 
 
 Add the following line to run without mount.sh
 
 ```
-blobfuse2 /home/azureuser/mntblobfuse fuse defaults,_netdev,--config-file=/home/azureuser/config.yaml,allow_other 0 0
+blobfuse2 /home/azureuser/mntblobfuse fuse3 defaults,_netdev,--config-file=/home/azureuser/config.yaml,allow_other 0 0
+```
+
+```
+If you are using fuse2 compliant system then use 'fuse' as file-system type in above /etc/fstab commandlet.
 ```
 
 ## Common issues
