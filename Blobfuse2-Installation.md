@@ -112,3 +112,8 @@ blobfuse2 /home/azureuser/mntblobfuse fuse defaults,_netdev,--config-file=/home/
    ```
    sudo apt-get install make cmake gcc g++ parallel
    ```
+7. While building from code in AML workspace, if you get the below error, then run the build command with sudo .
+   ```
+   fatal error: fuse3/fuse.h: No such file or directory
+   #include <fuse3/fuse.h>
+   ```
