@@ -29,7 +29,7 @@ sudo tdnf install fuse fuse3 blobfuse2
 Now you're all set to go! 
 
 # Install from Source 
-### 1. Install GoLang 1.16.X following [this](https://go.dev/doc/install) guideline
+### 1. Install GoLang 1.20.X following [this](https://go.dev/doc/install) guideline
 
 ### 2. Clone the GitHub repository
 ```
