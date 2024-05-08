@@ -1,13 +1,9 @@
-The following platforms are supported for Blobfuse2 as of 10/12/2022
-
-- Blobfuse2 is supported only on x86_64 architecture. 
-- ARM64 support is work-in-progress.
-- RHEL9 x86_64 is also WIP.
+Blobfuse2 is supported on x86_64 and ARM64 architectures.
 
 ## Ubuntu 
 - Ubuntu 18.04 (fuse2)
 - Ubuntu 20.04
-- Ubuntu 22.04
+- Ubuntu 22.04 (x86_64 and ARM64)
 
 ## Debian
 - Debian 9.0 (fuse2)
@@ -19,11 +15,13 @@ The following platforms are supported for Blobfuse2 as of 10/12/2022
 - CentOS 7.0
 
 ## RHEL
+- RHEL 7.0
 - RHEL 7.5
 - RHEL 7.8
+- RHEL 8.0
 - RHEL 8.1
 - RHEL 8.2
-- RHEL 8.6
+- RHEL 9.0 (x86_64 and ARM64)
 
 ## SUSE
 - SUSE 15
@@ -33,5 +31,5 @@ The following platforms are supported for Blobfuse2 as of 10/12/2022
 
 ## Mariner
 - Mariner 1.0 (fuse2)
-- Mariner 2.0 
+- Mariner 2.0 (x86_64 and ARM64)
 
