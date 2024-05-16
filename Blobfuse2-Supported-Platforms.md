@@ -4,6 +4,7 @@ Blobfuse2 is supported on x86_64 and ARM64 architectures.
 - Ubuntu 18.04 (fuse2)
 - Ubuntu 20.04
 - Ubuntu 22.04 (x86_64 and ARM64)
+- Ubuntu 24.04 (x86_64 and ARM64)
 
 ## Debian
 - Debian 9.0 (fuse2)
@@ -26,10 +27,13 @@ Blobfuse2 is supported on x86_64 and ARM64 architectures.
 ## SUSE
 - SUSE 15
 
-## Oracle
-- Oracle 8.1
-
 ## Mariner
-- Mariner 1.0 (fuse2)
 - Mariner 2.0 (x86_64 and ARM64)
 
+## Rocky
+- Rocky 8
+- Rocky 9
+
+## Alma
+- Alma 8
+- Alma 9
