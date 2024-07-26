@@ -11,7 +11,7 @@
     * [Limitations](./Blobfuse2-Limitations)
     * [Streaming](https://github.com/Azure/azure-storage-fuse/blob/main/STREAMING.md)
     * [Health Monitor](https://github.com/Azure/azure-storage-fuse/blob/main/tools/health-monitor/README.md)
-    * [Security Warnings](./Blobfuse2-Security-Warnings)
+    * [Vulnerabilities](./Blobfuse2-Vulnerabilities))
     * [WSL](./Blobfuse2-WSL)
     * [Docker Container](./Blobfuse2-Docker-Container)
   * [Blobfuse](./Blobfuse-(v1))
