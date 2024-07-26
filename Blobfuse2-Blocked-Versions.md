@@ -1,4 +1,4 @@
-## List of known vulnerabilities blocking your Blobfuse2 version
+## List of known issues blocking your Blobfuse2 version
 
 ### 1.1.1
 - Test
