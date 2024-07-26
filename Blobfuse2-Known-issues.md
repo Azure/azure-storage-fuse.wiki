@@ -5,7 +5,6 @@ If you are using versions 2.2.0, 2.2.1 and 2.3.0, refrain from using Block-cache
 
 Scenarios with potential issues
 1. Conducting random writes in Block-cache mode could result in writing incorrect data to blobs.  
-2. When carrying out random write operations, any introduced gaps in the data won't be maintained after being stored to blobs, leading to incorrect data. For instance, using a block-cache mode with a block size of 4MB and performing 2MB writes at the offsets of 0MB and 8MB would result in a file size of 4MB rather than the expected 10MB.
 2. When reading files, if the final block of a file contains incomplete data, you might encounter inaccurate information at the file's conclusion. This may manifest as nonsensical data, but it will not compromise the fidelity of the data present in blobs.
 
 ### 2.3.0~preview.1
