@@ -1,4 +1,4 @@
-## List of known vulnerabilities associated with different versions of Blobfuse2
+## List of known issues associated with different versions of Blobfuse2
 
 ### 2.3.0
 1. Test:
