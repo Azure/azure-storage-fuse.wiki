@@ -5,10 +5,10 @@
 2. Test:
 
 ### 2.3.0~preview.1
-Refer [this](#230) list.
+Refer [2.3.0](#230) list.
 
 ### 2.2.1
-Refer [this](#230) list.
+Refer [2.3.0](#230) list.
 
 ### 2.2.0
-Refer [this](#230) list.
+Refer [2.3.0](#230) list.
