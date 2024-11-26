@@ -13,17 +13,17 @@ We publish our binaries to below mentioned linux distros. Microsoft Packages lin
 - [Debian 11.0](https://packages.microsoft.com/debian/11/prod/pool/main/b/blobfuse2/)
 
 ## CentOS
-- CentOS 8.0
-- CentOS 7.0
+- [CentOS 8.0](https://packages.microsoft.com/centos/8/prod/Packages/b/)
+- [CentOS 7.0](https://packages.microsoft.com/centos/7/prod/Packages/b/)
 
 ## RHEL
-- RHEL 7.0
-- RHEL 7.5
-- RHEL 7.8
-- RHEL 8.0
-- RHEL 8.1
-- RHEL 8.2
-- RHEL 9.0 (x86_64 and ARM64)
+- [RHEL 7.x](https://packages.microsoft.com/rhel/7.0/prod/Packages/b/)
+- [RHEL 8.x](https://packages.microsoft.com/rhel/8/prod/Packages/b/)
+- [RHEL 9.x (x86_64 and ARM64)](https://packages.microsoft.com/rhel/9/prod/Packages/b/)
+- [RHEL 7.5](https://packages.microsoft.com/rhel/7.5/prod/Packages/b/)
+- [RHEL 7.8](https://packages.microsoft.com/rhel/7.8/prod/Packages/b/)
+- [RHEL 8.1](https://packages.microsoft.com/rhel/8.1/prod/Packages/b/)
+- [RHEL 8.2](https://packages.microsoft.com/rhel/8.2/prod/Packages/b/)
 
 ## SUSE
 - SUSE 15
