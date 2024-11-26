@@ -26,15 +26,18 @@ We publish our binaries to below mentioned linux distros. Microsoft Packages lin
 - [RHEL 8.2](https://packages.microsoft.com/rhel/8.2/prod/Packages/b/)
 
 ## SUSE
-- SUSE 15
+- [SUSE 15](https://packages.microsoft.com/sles/15/prod/Packages/b/)
 
 ## Mariner
-- Mariner 2.0 (x86_64 and ARM64)
+- [Mariner 2.0 (x86_64)](https://packages.microsoft.com/cbl-mariner/2.0/prod/Microsoft/x86_64/Packages/b/)
+- [Mariner 2.0 (ARM64)](https://packages.microsoft.com/cbl-mariner/2.0/prod/Microsoft/aarch64/Packages/b/)
+- [Mariner 3.0 (x86_64)](https://packages.microsoft.com/azurelinux/3.0/prod/ms-oss/x86_64/Packages/b/)
+- [Mariner 3.0 (ARM64)](https://packages.microsoft.com/azurelinux/3.0/prod/ms-oss/aarch64/Packages/b/)
 
 ## Rocky
-- Rocky 8
-- Rocky 9
+- [Rocky 8](https://packages.microsoft.com/rocky/8/prod/Packages/b/)
+- [Rocky 9](https://packages.microsoft.com/rocky/9/prod/Packages/b/)
 
 ## Alma
-- Alma 8
-- Alma 9
+- [Alma 8](https://packages.microsoft.com/alma/8/prod/Packages/b/)
+- [Alma 9](https://packages.microsoft.com/alma/9/prod/Packages/b/)
