@@ -1,4 +1,5 @@
 Blobfuse2 is supported on x86_64 and ARM64 architectures.
+We publish our binaries to below mentioned linux distros. Microsoft Packages links are embedded in respective distro. 
 
 ## Ubuntu 
 - [Ubuntu 18.04 (fuse2)](https://packages.microsoft.com/ubuntu/18.04/prod/pool/main/b/blobfuse2/)
@@ -7,9 +8,9 @@ Blobfuse2 is supported on x86_64 and ARM64 architectures.
 - [Ubuntu 24.04 (x86_64 and ARM64)](https://packages.microsoft.com/ubuntu/24.04/prod/pool/main/b/blobfuse2/)
 
 ## Debian
-- Debian 9.0 (fuse2)
-- Debian 10.0 (fuse2)
-- Debian 11.0
+- [Debian 9.0 (fuse2)](https://packages.microsoft.com/debian/9/prod/pool/main/b/blobfuse2/)
+- [Debian 10.0 (fuse2)](https://packages.microsoft.com/debian/10/prod/pool/main/b/blobfuse2/)
+- [Debian 11.0](https://packages.microsoft.com/debian/11/prod/pool/main/b/blobfuse2/)
 
 ## CentOS
 - CentOS 8.0
