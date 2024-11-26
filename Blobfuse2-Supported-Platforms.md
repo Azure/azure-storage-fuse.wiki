@@ -1,10 +1,10 @@
 Blobfuse2 is supported on x86_64 and ARM64 architectures.
 
 ## Ubuntu 
-- Ubuntu 18.04 (fuse2)
-- Ubuntu 20.04
-- Ubuntu 22.04 (x86_64 and ARM64)
-- Ubuntu 24.04 (x86_64 and ARM64)
+- [Ubuntu 18.04 (fuse2)](https://packages.microsoft.com/ubuntu/18.04/prod/pool/main/b/blobfuse2/)
+- [Ubuntu 20.04](https://packages.microsoft.com/ubuntu/20.04/prod/pool/main/b/blobfuse2/)
+- [Ubuntu 22.04 (x86_64 and ARM64)](https://packages.microsoft.com/ubuntu/22.04/prod/pool/main/b/blobfuse2/)
+- [Ubuntu 24.04 (x86_64 and ARM64)](https://packages.microsoft.com/ubuntu/24.04/prod/pool/main/b/blobfuse2/)
 
 ## Debian
 - Debian 9.0 (fuse2)
