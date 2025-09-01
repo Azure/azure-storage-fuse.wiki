@@ -15,7 +15,6 @@
     * [WSL](./Blobfuse2-WSL)
     * [Docker Container](./Blobfuse2-Docker-Container)
   * [Blobfuse](./Blobfuse-(v1))
-    * [Installation](./Blobfuse-Installation)
     * [Configuring and Running](./Blobfuse-Configuring-and-Running)
     * [Troubleshoot FAQ](./Blobfuse-Troubleshoot-FAQ)
     * [Limitations | Differences from POSIX](./Blobfuse-Limitations-%7C-Differences-from-POSIX)
