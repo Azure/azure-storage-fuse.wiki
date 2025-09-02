@@ -1,3 +1,17 @@
+
+## Limitations
+- In case of BlockBlob accounts, ACLs are not supported by Azure Storage so Blobfuse2 will by default return success for 'chmod' operation. However it will work fine for Gen2 (DataLake) accounts.
+- When Blobfuse2 is mounted on a container, SYS_ADMIN privileges are required for it to interact with the fuse driver. If container is created without the privilege, mount will fail. Sample command to spawn a docker container is 
+
+    `docker run -it --rm --cap-add=SYS_ADMIN --device=/dev/fuse --security-opt apparmor:unconfined <environment variables> <docker image>`
+- In case of `mount all` system may limit on number of containers you can mount in parallel (when you go above 100 containers). To increase this system limit use below command
+    `echo 256 | sudo tee /proc/sys/fs/inotify/max_user_instances`
+- Refer [this](#limitations-in-block-cache) for block-cache limitations.
+
+### Syslog security warning
+By default, Blobfuse2 will log to syslog. The default settings will, in some cases, log relevant file paths to syslog. 
+If this is sensitive information, turn off logging or set log-level to LOG_ERR.  
+
 ## Following file-system operations are not supported in Blobfuse2
 - mknod
 - link (hard link api)
@@ -22,6 +36,11 @@
 - XAttrs for file or directory
 - Hardlinks for file or directory
 - Last access time and Last change time for any file or directory
+- mkfifo : fifo creation is not supported by blobfuse2 and this will result in "function not implemented" error
+- chown  : Change of ownership is not supported by Azure Storage hence Blobfuse2 does not support this.
+- Creation of device files or pipes is not supported by Blobfuse2.
+- Blobfuse2 does not support extended-attributes (x-attrs) operations
+- Blobfuse2 does not support lseek() operation on directory handles. No error is thrown but it will not work as expected.
 
 
 ## Following file-system operations have altered behavior in Blobfuse2
@@ -31,7 +50,8 @@
 ## Unsupported scenarios
 - Blobfuse2 does not support overlapping mount paths. While running multiple instances of Blobfuse2 make sure each instance has a unique and non-overlapping mount point.
 - Blobfuse2 does not support co-existence with NFS on same mount path. Behavior in this case is undefined.
-- For non-HNS accounts (flat name space), Blobfuse2 expects special directory marker files to identify any directory. If such files do not exist on storage and '--virtual-directory=true' cli flag is not provided, Blobfuse2 will fail to identify directories.
+- For non-HNS accounts (flat name space), when data is uploaded through other means, Blobfuse2 expects special directory marker files to exist in container. For e.g. if you have a blob 'A/B/c.txt' then special marker files shall exist for 'A' and 'A/B'. To overcome this requirement, BlobFuse2 uses ListBlob aoi instead of GetBlobProperties api for 'ls' opertaion though ListBlob is costlier.
+- For non-HNS accounts (flat name space), `--virtual-directory=false` cli flag or `virtual-directory=false` option under `azstorage` section can be used to switch from ListBlob api to GetBlobProperties api but in absence of special directory marker, Blobfuse2 will fail to identify directories. Possible workaround to resolve this from your container is to either create the directory marker files manually through portal or run 'mkdir' command for 'A' and 'A/B' from blobfuse. Refer [me](https://github.com/Azure/azure-storage-fuse/issues/866) for details on this.
 - On non-HNS accounts chmod operations are not permitted and Blobfuse2 will return back success in such cases. 
 
 ## Breaking changes
