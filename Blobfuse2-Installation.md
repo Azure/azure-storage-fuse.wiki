@@ -1,14 +1,37 @@
 # Install from Apt/Yum Package Repositories
 blobfuse2 is currently available in the Microsoft product repositories for Ubuntu, Debian, CentOS, RedHat, SUSE and Mariner distros. Packages are only available for x86 platforms. 
 
-### 1. Configure the apt/yum repository for Microsoft products:
-Follow [this](https://docs.microsoft.com/en-us/windows-server/administration/Linux-Package-Repository-for-Microsoft-Software) guideline.
+### 1. Configure the repository for Microsoft products:
+#### Ubuntu
+```
+sudo wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb
+sudo dpkg -i packages-microsoft-prod.deb
+sudo apt-get update
+```
+Similarly, change the URL to .../ubuntu/16.04/... or .../ubuntu/18.04/... to reference another Ubuntu version.
+#### RedHat
+```
+sudo rpm -Uvh https://packages.microsoft.com/config/rhel/8/packages-microsoft-prod.rpm
+sudo dnf update
+```
+Similarly, change the URL to .../rhel/7/... to point to a Red Hat Enterprise Linux 7 distribution.
+#### SUSE / SLES
+```
+sudo rpm -Uvh https://packages.microsoft.com/config/sles/15/packages-microsoft-prod.rpm
+sudo zypper refresh
+```
+#### Mariner
+```
+sudo tdnf install -y https://packages.microsoft.com/config/mariner/2.0/packages-microsoft-prod.rpm
+sudo tdnf repolist --refresh
+```
+Follow [this](https://docs.microsoft.com/en-us/windows-server/administration/Linux-Package-Repository-for-Microsoft-Software) for detailed guideline.
 
-### 2. Install blobfuse2
-#### Ubuntu 18.04 / Debian 9 / Debian 10
-```
-sudo apt-get install fuse blobfuse2
-```
+
+
+
+### 2. Install blobfuse2 and fuse
+
 #### Ubuntu 20.04 / Ubuntu 22.04 / Debian 11
 ```
 sudo apt-get install fuse3 blobfuse2
