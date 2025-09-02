@@ -8,7 +8,7 @@
     * [Config](https://github.com/Azure/azure-storage-fuse/blob/main/setup/baseConfig.yaml)
     * [CLI Parameters](./Blobfuse2‐Cli‐Parameters)
     * [Environment Variables](./Blobfuse2‐Environment-Variables)
-   * [Config Guide](./Blobfuse2‐Config-Guide)
+    * [Config Guide](./Blobfuse2‐Config-Guide)
     * [Logging](./Blobfuse2-Logging)
     * [Troubleshoot](https://github.com/Azure/azure-storage-fuse/blob/main/TSG.md)
     * [Limitations](./Blobfuse2-Limitations)
