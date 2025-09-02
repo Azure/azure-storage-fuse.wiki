@@ -12,7 +12,7 @@
     * [Preload](./Blobfuse2‐Preload)
     * [Blob-Filter](./Blobfuse2‐Blob-Filter)
     * [Private Endpoint With HNS](./Blobfuse2‐Private-Endpoint-With-HNS)
-    * [Config Guide](./Blobfuse2‐Config-Guide)
+    * [Supported Operations](./Blobfuse2‐Supported-Operations)
     * [Logging](./Blobfuse2-Logging)
     * [Troubleshoot](https://github.com/Azure/azure-storage-fuse/blob/main/TSG.md)
     * [Limitations](./Blobfuse2-Limitations)
