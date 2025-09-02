@@ -13,6 +13,7 @@
     * [Environment Variables](./Blobfuse2‐Environment-Variables)
     * [Preload Data](./Blobfuse2‐Preload)
     * [Blob Filter](./Blobfuse2‐Blob-Filter)
+    * [Block Cache Limitations and Recommendations](./Blobfuse2-Blockcache-Limitations-And-Recommendations)
     * [Private Endpoint With HNS](./Blobfuse2‐Private-Endpoint-With-HNS)
     * [Supported Operations](./Blobfuse2‐Supported-Operations)
     * [Logging](./Blobfuse2-Logging)
