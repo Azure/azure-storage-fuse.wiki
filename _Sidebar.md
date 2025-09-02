@@ -6,6 +6,7 @@
     * [Migration from v1](https://github.com/Azure/azure-storage-fuse/blob/main/MIGRATION.md)
     * [Performance Improvements](./Blobfuse2-Performance-Improvements)
     * [Config](https://github.com/Azure/azure-storage-fuse/blob/main/setup/baseConfig.yaml)
+    * [CLI Parameters](./Blobfuse2-Cli-Parameters)
     * [Logging](./Blobfuse2-Logging)
     * [Troubleshoot](https://github.com/Azure/azure-storage-fuse/blob/main/TSG.md)
     * [Limitations](./Blobfuse2-Limitations)
