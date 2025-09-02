@@ -10,7 +10,7 @@
     * [Environment Variables](./Blobfuse2‐Environment-Variables)
     * [Config Guide](./Blobfuse2‐Config-Guide)
     * [Preload](./Blobfuse2‐Preload)
-    * [Blob-Filter](./Blobfuse2‐Blob-Filter)
+    * [Blob Filter](./Blobfuse2‐Blob-Filter)
     * [Private Endpoint With HNS](./Blobfuse2‐Private-Endpoint-With-HNS)
     * [Supported Operations](./Blobfuse2‐Supported-Operations)
     * [Logging](./Blobfuse2-Logging)
