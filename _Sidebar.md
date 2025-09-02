@@ -6,6 +6,7 @@
     * [Enhancements over v1](https://github.com/Azure/azure-storage-fuse/tree/main#distinctive-features-compared-to-blobfuse-v1x)
     * [Migration from v1](https://github.com/Azure/azure-storage-fuse/blob/main/MIGRATION.md)
     * [Performance Improvements](./Blobfuse2-Performance-Improvements)
+    * [Features of BlobFuse2](./Blobfuse2-Features)
     * [Config](https://github.com/Azure/azure-storage-fuse/blob/main/setup/baseConfig.yaml)
     * [CLI Parameters](./Blobfuse2‐Cli‐Parameters)
     * [Environment Variables](./Blobfuse2‐Environment-Variables)
