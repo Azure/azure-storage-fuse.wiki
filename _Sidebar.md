@@ -3,7 +3,7 @@
     * [Supported Platforms](./Blobfuse2-Supported-Platforms)
     * [Installation](./Blobfuse2-Installation)
     * [Config Guide](./Blobfuse2‐Config-Guide)
-    * [Enhancements over v1](https://github.com/Azure/azure-storage-fuse/tree/main#distinctive-features-compared-to-blobfuse-v1x)
+    * [Enhancements over V1](Blobfuse2-Enhancement-Over-V1)
     * [Migration from v1](https://github.com/Azure/azure-storage-fuse/blob/main/MIGRATION.md)
     * [Performance Improvements](./Blobfuse2-Performance-Improvements)
     * [Features of BlobFuse2](./Blobfuse2-Features)
