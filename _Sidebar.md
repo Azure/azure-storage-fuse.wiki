@@ -2,7 +2,7 @@
   * [Blobfuse2](./Blobfuse2)
     * [Supported Platforms](./Blobfuse2-Supported-Platforms)
     * [Installation](./Blobfuse2-Installation)
-    * [Supported operations and Usage](./Blobfuse2-Supported-Operation-Usage)
+    * [Supported operations and Usage](./Blobfuse2-Supported-Operation-and-Usage)
     * [Config Guide](./Blobfuse2‐Config-Guide)
     * [Enhancements over V1](Blobfuse2-Enhancement-Over-V1)
     * [Migration from v1](https://github.com/Azure/azure-storage-fuse/blob/main/MIGRATION.md)
