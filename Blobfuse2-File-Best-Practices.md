@@ -15,5 +15,6 @@
   - To control metadata caching at blobfuse set `attr-cache-timeout`.
   - To control data caching at blobfuse set `file-cache-timeout`.
   - For e.g. if your workflow requires file contents to be refreshed within 3 seconds of update, then set both above timeouts to 3.
+  - Setting them to 0 may give your instant refresh of contents but at cost of higher REST calls to storage.
 
 For details on the correct format, please refer to this [config file](https://github.com/Azure/azure-storage-fuse/blob/ba815585e3ce3b2d08f0009de26c212e655af50c/setup/advancedConfig.yaml#L37).
