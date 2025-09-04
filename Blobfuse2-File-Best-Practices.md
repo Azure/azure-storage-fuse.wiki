@@ -12,7 +12,7 @@
   - This configuration will lead to increased storage costs, as it generates more transactions.
 - To disable only kernel cache but keep Blobfuse cache (data and metadata), set `disable-kernel-cache: true` in common configurations.
   - Both `direct-io: true` and `disable-kernel-cache: true` should not be use together.
-  - To control metadata caching at blobfuse set 1attr-cache-timeout1.
+  - To control metadata caching at blobfuse set `attr-cache-timeout`.
   - To control data caching at blobfuse set `file-cache-timeout`.
   - For e.g. if your workflow requires file contents to be refreshed within 3 seconds of update, then set both above timeouts to 3.
 
