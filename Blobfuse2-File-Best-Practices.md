@@ -7,10 +7,13 @@
     - This will result in failure of certain directory operations.  
   - **FNS account** should **not** be mounted with `type: adls` (used to specify HNS) in the `azstorage` section.  
     - This will cause mount failures.
-- To disable all forms of caching at kernel as well as at Blobfuse level, set `direct-io: true` under the `libfuse` section of the config file.
+- To disable all forms of caching at kernel as well as at Blobfuse level, set `-o direct_io` CLI parameter.
   - This option forces every operation to call the storage service directly, ensuring you always have the most up-to-date data.
   - This configuration will lead to increased storage costs, as it generates more transactions.
-- To disable kernel cache but keep Blobfuse cache, set `disable-kernel-cache: true` in common configurations.
+- To disable only kernel cache but keep Blobfuse cache (data and metadata), set `disable-kernel-cache: true` in common configurations.
   - Both `direct-io: true` and `disable-kernel-cache: true` should not be use together.
+  - To control metadata caching at blobfuse set 1attr-cache-timeout1.
+  - To control data caching at blobfuse set `file-cache-timeout`.
+  - For e.g. if your workflow requires file contents to be refreshed within 3 seconds of update, then set both above timeouts to 3.
 
 For details on the correct format, please refer to this [config file](https://github.com/Azure/azure-storage-fuse/blob/ba815585e3ce3b2d08f0009de26c212e655af50c/setup/advancedConfig.yaml#L37).
