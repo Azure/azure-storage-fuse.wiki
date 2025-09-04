@@ -1,4 +1,3 @@
-## Config File Best Practices
 - If `type` is **not provided** in the `azstorage` section of the config file:  
   - **Blobfuse** will auto-detect the account type and set the respective endpoint.  
   - For **private endpoints**, exposing the DFS endpoint is required, otherwise the mount will fail.  
