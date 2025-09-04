@@ -9,7 +9,7 @@
     * [Performance Improvements](./Blobfuse2-Performance-Improvements)
     * [Features of BlobFuse2](./Blobfuse2-Features)
     * [Config](https://github.com/Azure/azure-storage-fuse/blob/main/setup/baseConfig.yaml)
-    * [Config File Best Practices](./Blobfuse2-File-Best-Practices)
+    * [Config File Best Practices](./Config-File-Best-Practices)
     * [CLI Parameters](./Blobfuse2‐Cli‐Parameters)
     * [Environment Variables](./Blobfuse2‐Environment-Variables)
     * [Preload Data](./Blobfuse2‐Preload)
