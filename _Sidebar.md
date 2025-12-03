@@ -1,6 +1,6 @@
   * [Home](./Home)
     * [How BlobFuse  Works](./How-Blobfuse2-Works)
-    * [MOUNT AZURE BLOB STORAGE USING BLOBFUSE](./Mount-Blobfuse)
+    * [Mount Blobfuse](./Mount-Blobfuse)
     * [Supported Platforms](./Blobfuse2-Supported-Platforms)
     * [Installation](./Blobfuse2-Installation)
     * [Supported operations and Usage](./Blobfuse2-Supported-Operation-and-Usage)
