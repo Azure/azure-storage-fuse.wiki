@@ -1,5 +1,5 @@
   * [Home](./Home)
-    * [How BlobFuse  Works](./Blobfuse2-How‐Works)
+    * [How BlobFuse  Works](./How-Blobfuse2-Works)
     * [Supported Platforms](./Blobfuse2-Supported-Platforms)
     * [Installation](./Blobfuse2-Installation)
     * [Supported operations and Usage](./Blobfuse2-Supported-Operation-and-Usage)
