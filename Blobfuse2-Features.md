@@ -1,8 +1,4 @@
-## Features
-- Mount an Azure storage blob container or datalake file system on Linux.
-- Basic file system operations such as mkdir, opendir, readdir, rmdir, open, 
-   read, create, write, close, unlink, truncate, stat, rename
-- Local caching to improve subsequent access times
-- Block-Cache to support reading AND writing large files 
-- Parallel downloads and uploads to improve access time for large files
-- Multiple mounts to the same container for read-only workloads
+## BlobFuse has following features
+[Blob Filter](./Blobfuse2‐Blob-Filter) - Restrict what all blobs a mount can see or operate on.\
+[Health Monitor](https://github.com/Azure/azure-storage-fuse/blob/main/tools/health-monitor/README.md) - Tool which will help in monitoring Blobfuse2 mounts.\
+[Preload Data](Blobfuse2‐Preload) - Helps by downloading entire containers or sub-directories to the local cache when you mount BlobFuse.
