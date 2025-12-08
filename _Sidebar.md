@@ -10,20 +10,20 @@
     * [Config File Best Practices](./Config-File-Best-Practices)
     * [CLI Parameters](./Blobfuse2‐Cli‐Parameters)
     * [Environment Variables](./Blobfuse2‐Environment-Variables)
-    * [Block Cache Limitations and Recommendations](./Blobfuse2-Blockcache-Limitations-And-Recommendations)
     * [Private Endpoint With HNS](./Blobfuse2‐Private-Endpoint-With-HNS)
     * [Logging](./Blobfuse2-Logging)
     * [Troubleshoot](https://github.com/Azure/azure-storage-fuse/blob/main/TSG.md)
+    * [Blocked Versions](./Blobfuse2-Blocked-Versions)
+* ### Limitations and Known Issues
+    * [Block Cache Limitations and Recommendations](./Blobfuse2-Blockcache-Limitations-And-Recommendations)
     * [Limitations](./Blobfuse2-Limitations)
     * [Known Issues](./Blobfuse2-Known-issues)
-    * [Blocked Versions](./Blobfuse2-Blocked-Versions)
-* [Limitations and Known Issues]
 * [Features](./BlobFuse2-Features)
     * [Blob Filter](./Blobfuse2‐Blob-Filter)
     * [Health Monitor](https://github.com/Azure/azure-storage-fuse/blob/main/tools/health-monitor/README.md)
     * [Preload Data](./Blobfuse2‐Preload)
 * [WSL](./Blobfuse2-WSL)
-* [BlobFusev1]
+* ### BlobFusev1
     * [Migration from v1](https://github.com/Azure/azure-storage-fuse/blob/main/MIGRATION.md)
     * [Performance Improvements](./Blobfuse2-Performance-Improvements)
 * [Docker Container](./Blobfuse2-Docker-Container)
