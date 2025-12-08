@@ -3,6 +3,7 @@
     * [Mount Blobfuse](./Mount-Blobfuse)
     * [CLI Parameters](./Blobfuse2‐Cli‐Parameters)
     * [Environment Variables](./Blobfuse2‐Environment-Variables)
+    * [Performance Benchmarks] (./BlobFuse2-Performance)
  * [Installation And Support](./Blobfuse2-Installation-Support)
     * [Installation](./Blobfuse2-Installation)
     * [Supported Platforms](./Blobfuse2-Supported-Platforms)
