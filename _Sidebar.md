@@ -20,7 +20,6 @@
     * [Preload Data](./Blobfuse2‐Preload)
     * [Logging](./Blobfuse2-Logging)
 * [Limitations and Known Issues](./Blobfuse2-Limitations-Issues)
-    * [Block Cache Limitations and Recommendations](./Blobfuse2-Blockcache-Limitations-And-Recommendations)
     * [Limitations](./Blobfuse2-Limitations)
     * [Known Issues](./Blobfuse2-Known-issues)
     * [Troubleshoot](https://github.com/Azure/azure-storage-fuse/blob/main/TSG.md)
