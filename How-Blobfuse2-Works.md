@@ -17,25 +17,18 @@ Streaming (Block Cache)
 
 Unlike traditional file caching, which downloads the entire file before serving, block cache mode **streams data in chunks (blocks)** and serves it as it downloads. This is designed for workloads involving **large files**, such as AI/ML training datasets, genomic sequencing, and HPC simulations.
 
-Recommendations for using Block cache:
+### Recommendations for using Block cache:
 
-* User applications must check the returned code(success/failure) for filesystem calls like read, write, close, flush, etc. If error is returned, the application must abort their respective operation.
+* User applications must check the returned code(success/failure) for filesystem calls like read, write, close, flush, etc. If error is returned, the application must abort their respective operation.
+* User applications must ensure that there is only one writer at a time for a given file.
+* When dealing with very large files (in TiB), the block-size must be configured accordingly. Azure Storage supports only [50,000blocks(https://learn.microsoft.com/en-us/rest/api/storageservices/put-block-list?tabs=microsoft-entra-id#remarks) per blob.
 
-* User applications must ensure that there is only one writer at a time for a given file.
-
-* When dealing with very large files (in TiB), the block-size must be configured accordingly. Azure Storage supports only [50,000blocks](https://learn.microsoft.com/en-us/rest/api/storageservices/put-block-list?tabs=microsoft-entra-id#remarks) per blob.
-
-Block cache should be used with following caveats:
-
-* Concurrent write operations on the same file using multiple handles is not checked for data consistency and may lead toincorrect data being written.
-
-* A read operation on a file that is being written to simultaneously by another process or handle will not return the mostup-to-date data.
-
-* When copying files with trailing null bytes using cp utility to a Blobfuse2 mounted path, use --sparse=never parameter to avoid data being trimmed. For example, cp--sparse=never src dest.
-
+### Block cache should be used with following caveats:
+* Concurrent write operations on the same file using multiple handles is not checked for data consistency and may lead toincorrect data being written.
+* A read operation on a file that is being written to simultaneously by another process or handle will not return the mostup-to-date data.
+* When copying files with trailing null bytes using cp utility to a Blobfuse2 mounted path, use --sparse=never parameter to avoid data being trimmed. For example, cp--sparse=never src dest.
 * In write operations, data written is persisted(or committed) to the Azure Storage container only when close, sync or flushoperations are called by user application.
-
-* Files cannot be modified if they were originally created with block-size different than the one configured.
+* Files cannot be modified if they were originally created with block-size different than the one configured.
 
 Use [this decision tree](https://github.com/Azure/azure-storage-fuse/wiki/Blobfuse2‐Config-Guide) to choose between File-cache and Streaming with Block cache modes.
 
