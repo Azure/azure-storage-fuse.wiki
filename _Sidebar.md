@@ -1,7 +1,7 @@
   * [What us BlobFuse](./Home)
     * [How BlobFuse  Works](./How-Blobfuse2-Works)
     * [Mount Blobfuse](./Mount-Blobfuse)
-    * [BlobFuse Commands](./Blobfuse2-Supported-Operation-and-Usage)
+    * [BlobFuse Operations](./Blobfuse2-Supported-Operation-and-Usage)
     * [CLI Parameters](./Blobfuse2‐Cli‐Parameters)
     * [Environment Variables](./Blobfuse2‐Environment-Variables)
     * [Performance Benchmarks](./BlobFuse2-Performance)
