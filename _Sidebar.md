@@ -14,7 +14,7 @@
     * [Logging](./Blobfuse2-Logging)
     * [Troubleshoot](https://github.com/Azure/azure-storage-fuse/blob/main/TSG.md)
     * [Blocked Versions](./Blobfuse2-Blocked-Versions)
-* ### Limitations and Known Issues
+* [Limitations and Known Issues](./Blobfuse2-Limitations-Issues)
     * [Block Cache Limitations and Recommendations](./Blobfuse2-Blockcache-Limitations-And-Recommendations)
     * [Limitations](./Blobfuse2-Limitations)
     * [Known Issues](./Blobfuse2-Known-issues)
@@ -23,7 +23,7 @@
     * [Health Monitor](https://github.com/Azure/azure-storage-fuse/blob/main/tools/health-monitor/README.md)
     * [Preload Data](./Blobfuse2‐Preload)
 * [WSL](./Blobfuse2-WSL)
-* ### BlobFusev1
+* [BlobFusev1](./BlobFusev1)
     * [Migration from v1](https://github.com/Azure/azure-storage-fuse/blob/main/MIGRATION.md)
     * [Performance Improvements](./Blobfuse2-Performance-Improvements)
 * [Docker Container](./Blobfuse2-Docker-Container)
