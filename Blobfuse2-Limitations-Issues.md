@@ -1,5 +1,3 @@
-Limitations
------------
 BlobFuse2 doesn't guarantee 100% POSIX compliance because BlobFuse2 simply translates requests into [Blob REST APIs](https://learn.microsoft.com/en-us/rest/api/storageservices/blob-service-rest-api). For example, rename operations are atomic in POSIX but not in BlobFuse2.
 
 
