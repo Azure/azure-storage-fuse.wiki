@@ -73,3 +73,9 @@ Guidance for creating a configuration file can be found [here](#).
 
 > [!NOTE]
 > Config file can be automatically generated with partially pre-filled settings using the command *gen-config*. Refer the [page](./Blobfuse2‐Generate-Config) for details. 
+
+Permissions
+-----------
+When a container is mounted with the default options, all files get 770 permissions and are accessible only by the user who does the mounting. To allow any user to access the BlobFuse2 mount, mount BlobFuse2 by using the --allow-other option. You also can configure this option in the YAML config file.
+
+As stated earlier, chown operations are not supported for either block blob storage (FNS) or Data Lake Storage (HNS). FNS storage accounts do not support chmod operations, HNS storage accounts do support chmod operations but only on child objects inside of the mount directory, not on the root mount directory. chmod may appear to succeed on mounted FNS containers or the HNS root mount directory, but the operation doesn't actually succeed.
