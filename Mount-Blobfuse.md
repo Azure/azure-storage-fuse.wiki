@@ -69,7 +69,7 @@ You should specify the necessary BlobFuse configuration and Azure storage creden
 
 [All Config options](https://github.com/Azure/azure-storage-fuse/blob/main/setup/baseConfig.yaml)
 
-Guidance for creating a configuration file can be found [here](#).
+Guidance for creating a configuration file can be found [here](https://github.com/Azure/azure-storage-fuse/wiki/BlobFuse2-ConfigFile).
 
 > [!NOTE]
 > Config file can be automatically generated with partially pre-filled settings using the command *gen-config*. Refer the [page](./Blobfuse2‐Generate-Config) for details. 
