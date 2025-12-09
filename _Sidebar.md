@@ -1,4 +1,4 @@
-  * [What us BlobFuse](./Home)
+  * [What is BlobFuse](./Home)
     * [How BlobFuse  Works](./How-Blobfuse2-Works)
     * [Mount Blobfuse](./Mount-Blobfuse)
     * [BlobFuse Operations](./Blobfuse2-Supported-Operation-and-Usage)
