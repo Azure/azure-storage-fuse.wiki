@@ -1,7 +1,7 @@
 # Install from Apt/Yum Package Repositories
 blobfuse2 is currently available in the Microsoft product repositories for Ubuntu, Debian, CentOS, RedHat, SUSE and Mariner distros. Packages are only available for x86 platforms. 
 
-### 1. Configure the repository for Microsoft products:
+### 1. [Configure the repository for Microsoft products](https://learn.microsoft.com/en-us/linux/packages):
 #### Ubuntu
 ```
 sudo wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb
