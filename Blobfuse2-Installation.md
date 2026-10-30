@@ -126,6 +126,13 @@ blobfuse2 /home/azureuser/mntblobfuse fuse3 defaults,_netdev,--config-file=/home
 ```
 If you are using fuse2 compliant system then use 'fuse' as file-system type in above /etc/fstab commandlet.
 ```
+## Grant access to the crash log file
+BlobFuse writes crash output to /var/log/blobfuse2.log. Ensure that the user running BlobFuse has permission to write to this file.
+```
+sudo touch /var/log/blobfuse2.log
+sudo chown <blobfuse-user>:<blobfuse-group> /var/log/blobfuse2.log
+sudo chmod 640 /var/log/blobfuse2.log
+```
 
 ## Common issues
 1. If you have added allow_other in above command, ensure allow_other setting is enabled at libfuse level. This configuration is set in /etc/fuse.conf file.
