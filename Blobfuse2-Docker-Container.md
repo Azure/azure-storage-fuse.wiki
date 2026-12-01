@@ -1,5 +1,3 @@
-# Blobfuse2 Docker Container
-
 The documentation of the BlobFuse2 container images is now in the repository: [docker/README.md](https://github.com/Azure/azure-storage-fuse/blob/main/docker/README.md). It covers:
 
 - pulling the images from the GitHub Container Registry (`ghcr.io/azure/blobfuse2`) and Azure Container Registry (`blobfuse2containers.azurecr.io`), and which tags and architectures are available;
